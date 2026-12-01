@@ -1,0 +1,10 @@
+{
+  "name": "welfare-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "기초생활수급자·기초연금 간편 확인",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
